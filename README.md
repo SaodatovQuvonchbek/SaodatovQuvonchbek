@@ -1,47 +1,157 @@
-<div>
-    <div align="center">
-<img width="100%" height = "100%" src="[https://camo.githubusercontent.com/e20822b4282c07ffd010cd05f855a6561d3b62358ca9e607e4901288dd748fcb/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f323133313939332f73637265656e73686f74732f343934383733362f74686f75676874776f726b732d6769665f6472696262626c652e676966](https://www.google.com/url?sa=i&url=https%3A%2F%2Fgithub.com%2FAnmol-Baranwal%2FCool-GIFs-For-GitHub&psig=AOvVaw0WCpWwFdXHvZM5osw6m9UN&ust=1708842378104000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCOja5Yqsw4QDFQAAAAAdAAAAABAE)" alt="cover" />
-</div>
-    <div align=center>
-        <img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fgithub.com%2FAnmol-Baranwal%2FCool-GIFs-For-GitHub&psig=AOvVaw0WCpWwFdXHvZM5osw6m9UN&ust=1708842378104000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCOja5Yqsw4QDFQAAAAAdAAAAABAE![image](https://github.com/SaodatovQuvonchbek/SaodatovQuvonchbek/assets/90883137/ff7ba64c-0d2c-4839-aeeb-426ceea77670)
-" alt="Headline" />
-    </div>
-    <div align=center>
-        <a href="https://www.linkedin.com/in/quvonch-saodatov-780442239/"><img src="https://img.shields.io/badge/Linkedin-0077b5?style=flat&logo=linkedin" alt="LinkedIn" /></a>
-        <a href="[https://www.upwork.com/freelancers/~0121ca7f3563e57c0b](https://dev.to/saodatovquvonchbek)"><img src="[https://img.shields.io/badge/Upwork-494949?style=flat&logo=upwor](https://practicaldev-herokuapp-com.freetls.fastly.net/assets/devlogo-pwa-512.png)k" alt="" /></a>
-        <a href="https://t.me/KS_coders"><img src="https://img.shields.io/badge/Telegram-0088cc?style=flat&logo=telegram" alt="Telegram" /></a>
-    </div>
-<h3 align="center">.NET Desktop,Backend developer , Asp.Net Technologies developer</h3>
+# 👋 Hi, I'm Quvonchbek Saodatov
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=saodatovquvonchbek&label=Profile%20views&color=0e75b6&style=flat" alt="saodatovquvonchbek" /> </p>
+### Software Developer | .NET Backend Developer | Cybersecurity Enthusiast
 
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Quvonchbek%20Saodatov&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Building%20Solutions%20Through%20Code%20%26%20Technology&descAlignY=55&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=220\&section=header\&text=Quvonchbek%20Saodatov\&fontSize=40\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35\&desc=Building%20Solutions%20Through%20Code%20%26%20Technology\&descAlignY=55\&descSize=16)" width="100%" />
+\</p>
 
+\<p align="center">
+&#x20; \<a href="[https://github.com/SaodatovQuvonchbek](https://github.com/SaodatovQuvonchbek)">
+&#x20;   \<img src="[https://komarev.com/ghpvc/?username=SaodatovQuvonchbek&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=SaodatovQuvonchbek\&label=PROFILE%20VIEWS\&color=0e75b6\&style=for-the-badge)" alt="Profile Views"/>
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/SaodatovQuvonchbek?tab=followers](https://github.com/SaodatovQuvonchbek?tab=followers)">
+&#x20;   \<img src="[https://img.shields.io/github/followers/SaodatovQuvonchbek?label=Followers&style=for-the-badge&color=blue](https://img.shields.io/github/followers/SaodatovQuvonchbek?label=Followers\&style=for-the-badge\&color=blue)" alt="Followers"/>
+&#x20; \</a>
+\</p>
 
-- 🔭 I’m currently working on [Dictionary](https://github.com/SaodatovQuvonchbek/Dictionary_uzb_rus_eng.git)
+---
 
-- 🌱 I’m currently learning **Laravel and Asp.net(MVC)**
+## 🚀 About Me
 
-- 💬 Ask me about **C# .Net Desktop , PHP**
+I'm a software developer passionate about building practical applications, backend systems, and exploring modern technologies.
 
-- 📫 How to reach me **saodatovquvonch8@gmail.com**
+My primary focus is on the **.NET ecosystem**, backend development, database architecture, and software engineering. I also have a strong interest in cybersecurity, computer networks, Linux systems, and artificial intelligence.
 
-- ⚡ Fun fact **I'm happy**
+- 💻 Focused on **C#, .NET, ASP.NET Core and Backend Development**.
+- 🌐 Experienced with web and desktop application development.
+- 🛡️ Interested in Cybersecurity, Network Security, and Infrastructure Protection.
+- 🐧 Exploring Linux environments and cybersecurity tools.
+- 🤖 Interested in Artificial Intelligence and AI-powered applications.
+- 🗄️ Working with relational databases and application architecture.
+- 📚 Continuously learning and improving my technical skills.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/saodatovquvonchbek" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="saodatovquvonchbek" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/quvonch-saodatov-780442239/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="quvonch-saodatov-780442239/" height="30" width="40" /></a>
-</p>
+## 🛠️ Technical Skills
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a><a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
+### 💻 Programming Languages
 
-<div align="center">
-    
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=cs,php,python,js,cpp](https://skillicons.dev/icons?i=cs,php,python,js,cpp)" />
+\</p>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=saodatovquvonchbek&show_icons=true&locale=en&layout=compact" alt="saodatovquvonchbek" /></p>
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=saodatovquvonchbek&show_icons=true&locale=en" alt="saodatovquvonchbek" /></p>
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=saodatovquvonchbek&" alt="saodatovquvonchbek" /></p>
-  
-<p align="cenet"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=saodatovquvonchbek" alt="saodatovquvonchbek" /></a> </p>
-    </div>
+### ⚙️ Backend Development
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=dotnet,laravel,nodejs,express](https://skillicons.dev/icons?i=dotnet,laravel,nodejs,express)" />
+\</p>
+
+- C#
+- .NET / ASP.NET Core
+- ASP.NET MVC
+- PHP / Laravel
+- Node.js / Express.js
+- RESTful API Development
+
+### 🎨 Frontend Development
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,react](https://skillicons.dev/icons?i=html,css,bootstrap,react)" />
+\</p>
+
+- HTML5 / CSS3
+- Bootstrap
+- JavaScript
+- React.js
+
+### 🗄️ Databases & Data Management
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,sqlite,supabase](https://skillicons.dev/icons?i=mysql,postgres,sqlite,supabase)" />
+\</p>
+
+- Microsoft SQL Server
+- MySQL
+- PostgreSQL
+- SQLite
+- Supabase
+
+### 🛡️ Cybersecurity & Networking
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=linux,kali,bash](https://skillicons.dev/icons?i=linux,kali,bash)" />
+\</p>
+
+- Network Security Fundamentals
+- Linux Administration
+- Kali Linux
+- Firewall Technologies
+- Fortinet Security Solutions
+- Network Monitoring
+- Virtualization with VMware
+
+### 🔧 Development Tools
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,visualstudio,vim](https://skillicons.dev/icons?i=git,github,vscode,visualstudio,vim)" />
+\</p>
+
+- Git & GitHub
+- Visual Studio
+- Visual Studio Code
+- VMware Workstation
+- Linux Environments
+
+---
+
+## 📌 Featured Projects
+
+### 📖 Dictionary — Uzbek / Russian / English
+
+A multilingual dictionary project designed to make language learning and translation more accessible.
+
+🔗 [View Repository](https://github.com/SaodatovQuvonchbek/Dictionary_uzb_rus_eng)
+
+### 💡 Other Areas of Interest
+
+- Backend and REST API development
+- Desktop application development with .NET
+- Database-driven information systems
+- AI-powered applications
+- Cybersecurity and network infrastructure projects
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=SaodatovQuvonchbek&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=SaodatovQuvonchbek\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Stats"/>
+&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SaodatovQuvonchbek&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=SaodatovQuvonchbek\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
+\</p>
+
+\<p align="center">
+&#x20; \<img width="90%" src="[https://github-readme-streak-stats.herokuapp.com/?user=SaodatovQuvonchbek&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=SaodatovQuvonchbek\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
+\</p>
+
+\<p align="center">
+&#x20; \<img width="90%" src="[https://github-profile-trophy.vercel.app/?username=SaodatovQuvonchbek&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=SaodatovQuvonchbek\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" alt="GitHub Trophies"/>
+\</p>
+
+---
+
+## 🌐 Connect With Me
+
+\<p align="left">   \<a href="[https://www.linkedin.com/in/quvonch-saodatov-780442239/](https://www.linkedin.com/in/quvonch-saodatov-780442239/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="[https://t.me/KS_coders](https://t.me/KS_coders)">     \<img src="[https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge\&logo=telegram\&logoColor=white)" alt="Telegram"/>   \</a>   \<a href="mailto\:saodatovquvonch8\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a>   \<a href="[https://dev.to/saodatovquvonchbek](https://dev.to/saodatovquvonchbek)">     \<img src="[https://img.shields.io/badge/DEV.TO-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white](https://img.shields.io/badge/DEV.TO-0A0A0A?style=for-the-badge\&logo=dev.to\&logoColor=white)" alt="Dev.to"/>   \</a> \</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>"Great software is built through curiosity, consistency, and continuous learning."\</i>
+\</p>
+
+\<p align="center">
+&#x20; ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=100\&section=footer)" width="100%"/>
+\</p>
